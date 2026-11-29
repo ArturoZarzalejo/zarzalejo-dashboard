@@ -1,4 +1,4 @@
-# The pieces of zarzalejo-dashboard on Arturo's architecture map (/mapa/arquitectura in vision-monorepo).
+# The pieces of zarzalejo-dashboard on Arturo's architecture map (/mapa in vision-monorepo).
 # vision's `mapa sync` reads this file from the clone (or from GitHub main) and checks it: an arrow to a piece
 # that doesn't exist, a repeated id or a missing field shows up in «Te toca». Format and recipe:
 # https://github.com/ArturoZarzalejo/vision-monorepo/blob/main/apps/vision-manager/docs/architecture-map.md
