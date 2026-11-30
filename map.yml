@@ -16,6 +16,9 @@ pieces:
     has:
       - what: Portada
       - what: Política de privacidad
+    open:
+      label: Abrir la web
+      href: https://arturozarzalejo.github.io/zarzalejo-dashboard/
     docs:
       - label: El repo
         href: https://github.com/ArturoZarzalejo/zarzalejo-dashboard
