@@ -1,3 +1,5 @@
+@../AGENTS.md
+
 # zarzalejo-dashboard
 
 Arturo's public site (static HTML and CSS, no build).
