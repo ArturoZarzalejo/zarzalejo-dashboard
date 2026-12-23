@@ -6,7 +6,7 @@ Arturo's public site (static HTML and CSS, no build).
 
 ## The architecture map
 
-This repo's pieces are drawn on Arturo's architecture map (vision's `/mapa`) from `map.yml`
+This repo's pieces are drawn on Arturo's architecture map (Zarzalejo Workflow, on his Mac) from `map.yml`
 at its root. Format, and how the map stays current: `~/Documents/Proyectos/workspace/README.md`, «The
 architecture map's specs».
 
